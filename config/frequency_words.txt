@@ -1,0 +1,128 @@
+# ============================================================================
+# TrendRadar 编程圈日报关键词
+#
+# 目标：推送开发者每天值得看的编程语言、前端、后端、云原生、
+# 数据库、开源、安全、AI 编程工具和工程实践内容。
+# 语法：先写 [GLOBAL_FILTER]，再用 [WORD_GROUPS] 切回关键词组。
+# ============================================================================
+
+[GLOBAL_FILTER]
+彩票
+博彩
+赌博
+带货
+直播间
+娱乐八卦
+明星
+房价
+楼市
+减肥
+养生
+高考
+考研
+股市
+美股
+财经
+特朗普
+伊朗
+以色列
+俄乌
+震惊
+惊呆
+刚刚
+速看
+全网疯传
+
+[WORD_GROUPS]
+
+[AI 编程与开发工具]
+/\bGitHub Copilot\b|\bCopilot\b|\bCursor\b|\bWindsurf\b|\bCodeium\b|\bClaude Code\b|\bCodex\b|\bCline\b|\bContinue\b|\bAider\b|\bTabnine\b|\bCody\b|\bJetBrains AI\b|\bOpenCode\b|\bZed AI\b|\bMCP\b|\bModel Context Protocol\b|\bcoding agent\b|\bAI agent\b|\bVibe Coding\b/i
+AI 编程
+代码生成
+智能体
+工具调用
+@8
+
+[开源与 GitHub]
+/\bGitHub\b|\bGitLab\b|\bopen source\b|\bOSS\b|\bApache\b|\bMIT License\b|\bGPL\b|\brelease\b|\bmaintainer\b|\bdependency\b/i
+开源
+开源项目
+维护者
+软件供应链
+许可证
+@10
+
+[编程语言与运行时]
+/\bPython\b|\bJavaScript\b|\bTypeScript\b|\bRust\b|\bGolang\b|\bGo\b|\bJava\b|\bC\+\+\b|\bC#\b|\bPHP\b|\bRuby\b|\bSwift\b|\bKotlin\b|\bZig\b|\bElixir\b|\bScala\b|\bDart\b|\bLua\b/i
+编程语言
+语言版本
+编译器
+运行时
+包管理器
+@10
+
+[前端与 Web 平台]
+/\bReact\b|\bVue\b|\bAngular\b|\bSvelte\b|\bNext\.js\b|\bNuxt\b|\bVite\b|\bWebpack\b|\bRollup\b|\bBun\b|\bDeno\b|\bNode\.js\b|\bnpm\b|\bpnpm\b|\byarn\b|\bWebAssembly\b|\bWASM\b|\bWebGPU\b|\bCSS\b|\bHTML\b|\bbrowser\b|\bChrome\b|\bFirefox\b/i
+前端
+浏览器
+Web 平台
+网页性能
+前端工程化
+@10
+
+[后端、数据库与架构]
+/\bAPI\b|\bREST\b|\bGraphQL\b|\bgRPC\b|\bmicroservices\b|\bserverless\b|\bKafka\b|\bRabbitMQ\b|\bRedis\b|\bPostgreSQL\b|\bMySQL\b|\bSQLite\b|\bMongoDB\b|\bElasticsearch\b|\bClickHouse\b|\bDynamoDB\b|\bcache\b|\bdatabase\b/i
+后端
+数据库
+架构
+分布式
+消息队列
+缓存
+@10
+
+[云原生与 DevOps]
+/\bDocker\b|\bKubernetes\b|\bK8s\b|\bLinux\b|\bTerraform\b|\bHelm\b|\bArgo CD\b|\bPrometheus\b|\bGrafana\b|\bCI\/CD\b|\bGitHub Actions\b|\bDevOps\b|\bSRE\b|\bobservability\b|\bdeployment\b|\bcontainer\b/i
+云原生
+容器
+部署
+可观测
+运维
+持续集成
+@10
+
+[安全与软件供应链]
+/\bCVE\b|\bRCE\b|\b0-day\b|\bzero-day\b|\bXSS\b|\bCSRF\b|\bSQL injection\b|\bLog4Shell\b|\bxz\b|\bnpm malware\b|\bPyPI malware\b|\bsupply chain\b|\bsecret leak\b|\bsecrets leakage\b|\bvulnerability\b|\bsecurity\b/i
+漏洞
+安全
+供应链攻击
+恶意包
+凭证泄漏
+@8
+
+[移动与客户端]
+/\biOS\b|\bAndroid\b|\bFlutter\b|\bReact Native\b|\bElectron\b|\bTauri\b|\bSwiftUI\b|\bJetpack Compose\b|\bdesktop app\b|\bmobile app\b/i
+移动开发
+桌面客户端
+跨平台
+客户端工程
+@6
+
+[系统与底层技术]
+/\bLinux kernel\b|\bWindows\b|\bmacOS\b|\bFreeBSD\b|\bLLVM\b|\bGCC\b|\bcompiler\b|\bfilesystem\b|\bvirtualization\b|\bWebAssembly\b|\bWASM\b|\bperformance\b|\bprofiling\b|\bmemory\b|\bconcurrency\b/i
+操作系统
+编译器
+性能优化
+并发
+内存
+底层技术
+@8
+
+[工程实践与开发者文化]
+/\bsoftware engineering\b|\bcode review\b|\bpull request\b|\brefactor\b|\btechnical debt\b|\btesting\b|\bunit test\b|\bdeveloper experience\b|\bDX\b|\bStack Overflow\b|\bHacker News\b|\bLobsters\b/i
+工程实践
+代码审查
+测试
+重构
+开发者体验
+技术债
+@8

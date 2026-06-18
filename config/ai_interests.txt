@@ -1,0 +1,35 @@
+# ============================================================================
+# TrendRadar AI 兴趣描述：编程圈日报
+#
+# 当前 config.yaml 先关闭 AI 分析/翻译，避免没有 API Key 时运行失败。
+# 以后配置 AI_API_KEY 后，可把 filter.method 改成 ai，或开启 ai_analysis。
+# ============================================================================
+
+下面是我要关注的内容：
+
+重要性排序：越靠前越重要。如果一条新闻可归入多个方向，请优先归入更靠前的方向。
+
+1. AI 编程与开发工具：关注 GitHub Copilot、Cursor、Windsurf、Claude Code、Codex、Cline、Continue、Aider、MCP、Coding Agent、AI IDE、代码生成、自动代码审查和开发流程自动化。
+
+2. 开源与 GitHub：关注 GitHub、GitLab、热门开源项目、重要 release、许可证、维护者经济、开源商业化、依赖治理、软件供应链和社区治理。
+
+3. 编程语言与运行时：关注 Python、JavaScript、TypeScript、Rust、Go、Java、C++、C#、PHP、Ruby、Swift、Kotlin、Zig、Elixir、Dart 等语言的新版本、编译器、运行时、包管理器和生态变化。
+
+4. 前端与 Web 平台：关注 React、Vue、Angular、Svelte、Next.js、Nuxt、Vite、Webpack、Bun、Deno、Node.js、npm、pnpm、WebAssembly、WebGPU、CSS、浏览器 API 和前端工程化。
+
+5. 后端、数据库与系统架构：关注 API、REST、GraphQL、gRPC、微服务、Serverless、Kafka、Redis、PostgreSQL、MySQL、SQLite、MongoDB、Elasticsearch、ClickHouse、缓存、消息队列、分布式架构和性能优化。
+
+6. 云原生、DevOps 与基础设施：关注 Docker、Kubernetes、Linux、Terraform、Helm、Argo CD、Prometheus、Grafana、CI/CD、GitHub Actions、SRE、可观测性、部署平台和云服务变化。
+
+7. 安全与软件供应链：关注 CVE、RCE、0-day、XSS、CSRF、SQL 注入、npm/PyPI 恶意包、依赖投毒、凭证泄漏、开源依赖治理和修复建议。
+
+8. 移动、桌面与客户端开发：关注 iOS、Android、Flutter、React Native、Electron、Tauri、SwiftUI、Jetpack Compose、跨平台客户端和应用发布策略。
+
+9. 系统、编译器与底层技术：关注 Linux kernel、Windows、macOS、FreeBSD、LLVM、GCC、文件系统、网络协议、虚拟化、并发、内存管理和性能工程。
+
+10. 工程实践与开发者文化：关注代码审查、测试、重构、技术债、开发者体验、团队工程效率、Stack Overflow、Hacker News、Lobsters、DEV Community 和高质量技术博客。
+
+标题质量要求：
+- 优先保留能让开发者马上了解技术趋势、工具变化、漏洞风险或工程实践的内容。
+- 跳过纯营销软文、标题党、娱乐八卦、政治财经热点和无技术含量的泛商业新闻。
+- 对重要 release、安全漏洞、供应链攻击、开发工具重大更新、语言生态变化和真实工程实践提高优先级。
